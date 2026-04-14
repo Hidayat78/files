@@ -1,0 +1,21 @@
+{
+  "name": "lead-gen-maps",
+  "version": "1.0.0",
+  "description": "Google Maps lead generation for businesses without websites",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^16.4.5",
+    "googleapis": "^140.0.0",
+    "p-limit": "^3.1.0",
+    "p-retry": "^4.6.2",
+    "playwright": "^1.44.0",
+    "winston": "^3.13.0",
+    "yargs": "^17.7.2"
+  }
+}

@@ -1,0 +1,5 @@
+/.env
+/logs
+/mnt
+/node_modules
+/output
